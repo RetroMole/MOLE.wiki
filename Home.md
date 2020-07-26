@@ -1,2 +1,2 @@
-Welcome to the Lunar-Alchemy wiki!
+Welcome to the Lucidyarno wiki!
 Coming Söön™

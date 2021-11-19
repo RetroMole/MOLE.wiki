@@ -15,10 +15,10 @@ aswell as all the formats it supports to import or export
 	1. [Compressed projects (`*.moleproj`)](#compressed-projects)
 	2. [Hashes (`*.sha1`)](#hashes)
 	3. Stacks (`*.stk`)
-	4. Cached pointers (`*_ptr.bin`)
 	5. [Cached data (`*_dat.bin`)](#cached-data)
 		1. [Global header](#cached-global-header)
 		2. [Graphics](#cached-graphics)
+		3. [Pointer Tables](#cached-pointers) (`*_ptr.bin`)
 	6. Backups
 ___
 ## Import-/Export-able formats
@@ -61,10 +61,6 @@ ___
 WIP
 
 ___
-## Cached pointers
-WIP
-
-___
 ## Cached data
 <a id="cached-data"></a>
 - ### Size:
@@ -102,7 +98,12 @@ ___
 		| 0x10   | Format |                 1 byte                 | Which of the 5 graphics formats available the following Data chunk is encoded in.<br>Expandable up to 16 formats | No        | Yes, after a Data chunk  |
 		| 0x11   |  Size  |                 2 bytes                |                                         Size of the following Data chunk                                         | No        | Yes, after a Format byte |
 		| 0x13   |  Data  | Variable, based on Size bytes          |                                            Decompressed graphics data                                            | No        | Yes, after Size bytes    |
-
+	- ### Type 0x01, Pointer Table:
+		Stores a bunch of 4-byte (unsigned integer) pointers one after another
+		<a id="cached-pointers"></a>
+		| Offset |   Name  |  Size  |               Description               | Optional? | Repeateable?    |
+		|--------|:-------:|:------:|:---------------------------------------:|-----------|-----------------|
+		| 0x10   | Pointer | 4 byte | Unsigned Integer representing a pointer | No        | Yes, infinitely |
 ___
 ## Backups
 WIP

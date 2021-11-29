@@ -24,12 +24,36 @@
 
 ### Etc...
 
-- Smthng
+- The entirety of the Lunar Magic toolset contained...
+- EXCEPT for the overworld stuff
+- Done before the end of 2022
 
 ## Release 2.0.0
+
+- Contain all the existing OW systems.
+- By 6 months trough 2023
+
 ## Release 3.0.0
+
+- Revamped OW system
+- Allowing for even more maps
+- TBA
+
 ## Release 4.0.0
+
+- online stuff gets involved
+- SMWC browsing, upload/download, comments, threads,
+- aplugins thread for MOLE
+- installing, and using these plugins
+- inserting patches, blocks, gfx, palettes, etc...
+- extraction, exporting, importing, etc...
+- TBA
+
 ## Release 5.0.0
 
+- Focus on bringing about decomp support
+- Work with decompilation more easily then with a raw ROM
+- By the end of 2025
+
 # Beyond the versions
-```WIP```
+```TBA```

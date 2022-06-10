@@ -1,4 +1,5 @@
-# File Formats
+# !!!OUTDATED!!!
+## See: Core.Utility.Import and Core.Utility.Export on dev branch for currently implemented file formats
 Mole, aswell as other SMW romhacking tools use a bunch of often undocumented file formats,
 this page will serve to describe in detail all the file formats Mole uses internally,
 aswell as all the formats it supports to import or export
